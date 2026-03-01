@@ -55,6 +55,6 @@ The website is made with Flutter(frontend) & Firebase(for realtime behavior), im
 
 ### Credentials for logging in to Agent-dashboard :
 
-    usernames : Rohit, Samule, Martin.
-    password : 12345 same for all.
+    usernames : thekarthek
+    password : 12345
 
